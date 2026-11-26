@@ -80,13 +80,13 @@ Berikut adalah susunan direktori dan fungsi masing-masing bagian pada aplikasi P
   * README.md
 
 ### Penjelasan Tanggung Jawab Direktori & File Utama
-* *index.php*: Titik masuk utama (*entry point) aplikasi yang bertindak sebagai router untuk memvalidasi parameter URL page dan memuat halaman yang sesuai.
+* *index.php*: Titik masuk utama (entry point) aplikasi yang bertindak sebagai router untuk memvalidasi parameter URL page dan memuat halaman yang sesuai.
 * *config/*: Menyimpan file konfigurasi aplikasi, khususnya database.php untuk pengaturan koneksi ke database MySQL.
 * *views/*: Menyimpan komponen tampilan bersama seperti header.php, footer.php, dashboard.php, dan halaman error 404.php.
-* *helpers/*: Menyimpan kumpulan *function umum pada functions.php (seperti format rupiah, escaping HTML, validasi, dan pesan flash) agar dapat dipakai ulang di berbagai modul.
+* *helpers/*: Menyimpan kumpulan function umum pada functions.php (seperti format rupiah, escaping HTML, validasi, dan pesan flash) agar dapat dipakai ulang di berbagai modul.
 * *modules/*: Menyimpan modul-modul fitur aplikasi yang dikelompokkan berdasarkan fungsinya, seperti modul pengelolaan data (list.php, add.php, edit.php, delete.php) dan autentikasi (login.php, logout.php).
 * *assets/*: Menyimpan file statis pendukung antarmuka seperti file stylesheet (css/) dan skrip (js/).
-* *.htaccess*: Mengatur aturan *URL rewriting pada server Apache agar URL terlihat lebih ringkas tanpa menampilkan index.php?page=.
+* *.htaccess*: Mengatur aturan URL rewriting pada server Apache agar URL terlihat lebih ringkas tanpa menampilkan index.php?page=.
 
 ---
 
